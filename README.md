@@ -125,7 +125,7 @@ deep-learning-image-classifier/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/deep-learning-image-classifier.git
+https://github.com/vastani001/deep-learning-image-classifier.git
 cd deep-learning-image-classifier
 ```
 
